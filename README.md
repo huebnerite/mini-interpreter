@@ -26,5 +26,5 @@ note- the AST is not fully completed its not actually being walked its just bein
 ## How to run
 Edit "Tokenizer("1++")" to any sort of addition.
 ```
-python main.py
+python index.py
 ```
